@@ -1,0 +1,21 @@
+python run_mast3r_sfm.py   --input_dir ./input_image   --output_dir ./output_model   --model_name ./checkpoints/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric.pth   --image_size 512
+
+
+노트북
+
+
+conda activate mast3r
+cd mast3r
+bash auto_process.sh 킴
+
+바탕화면에 good_sample.glb 켜고
+mast3r/output_model/result.glb 도 찾아서 킴
+
+
+
+
+잿슨
+cam (conda activate webcam_env && cd my_picture)
+python3 single_webcam_send.py
+
+

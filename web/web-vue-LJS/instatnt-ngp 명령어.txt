@@ -1,0 +1,18 @@
+C:\Users\SSAFY>cd desktop
+
+C:\Users\SSAFY\Desktop>cd Instant-ngp
+
+C:\Users\SSAFY\Desktop\Instant-ngp>.\instant-ngp.exe --scene="C:/Users/SSAFY/Desktop/instant-ngp/data/colmap"
+
+## 특징점 추출
+colmap.bat feature_extractor --database_path "C:\Users\SSAFY\Desktop\instant-ngp\data\colmap\database.db" --image_path "C:\Users\SSAFY\Desktop\instant-ngp\data\colmap\images\images"
+
+## 특징점 매칭
+colmap.bat exhaustive_matcher --database_path "C:\Users\SSAFY\Desktop\instant-ngp\data\colmap\database.db"
+
+
+## sparse 포인트 클라우드 생성
+colmap.bat mapper --database_path "C:\Users\SSAFY\Desktop\instant-ngp\data\colmap\database.db" --image_path "C:\Users\SSAFY\Desktop\instant-ngp\data\colmap\images\images" --output_path "C:\Users\SSAFY\Desktop\instant-ngp\data\colmap\sparse"
+
+##tranform 명령어
+python scripts/colmap2nerf.py --images "C:/Users/SSAFY/Desktop/instant-ngp/data/colmap/images" --text "C:/Users/SSAFY/Desktop/instant-ngp/data/colmap/sparse/0"

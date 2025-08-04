@@ -1,0 +1,13 @@
+# set environment in Anaconda
+conda activate ngp
+
+# Pull images from movie
+python scripts\colmap2nerf.py --video_in data\test.mp4 --video_fps 2 --run_colmap --aabb_scale 16 --overwrite
+
+# camera match given set of images - run in data directory
+cd chesterwood
+python C:\Users\SSAFY\Desktop\Instant-ngp\scripts\colmap2nerf.py --colmap_matcher exhaustive --run_colmap --aabb_scale 16 --overwrite
+
+# run interactive instant-ngp
+cd ..
+instant-ngp chesterwood
