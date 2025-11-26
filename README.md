@@ -1,4 +1,9 @@
 # SSAFY 공통 프로젝트 3D 인생 4컷
+## 기술
+FE: vue
+BE: express.js
+DATA: MySQL
+AI: mast3r
 ## ⏰개발기간
 * 일시: 2025.07.07(월)~2025.07.31(금)
 ## 🤝팀원
